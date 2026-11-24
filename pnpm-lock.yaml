@@ -12,11 +12,11 @@ importers:
         specifier: 0.1.7
         version: 0.1.7(next@16.4.3(@babel/core@7.29.0)(@types/node@20.19.41)(react-dom@19.2.4(react@19.2.4))(react@19.2.4))(react-dom@19.2.4(react@19.2.4))(react@19.2.4)
       '@einblick/editor':
-        specifier: 0.4.0
-        version: 0.4.0(next@16.4.3(@babel/core@7.29.0)(@types/node@20.19.41)(react-dom@19.2.4(react@19.2.4))(react@19.2.4))(react-dom@19.2.4(react@19.2.4))(react@19.2.4)
+        specifier: 0.4.1
+        version: 0.4.1(next@16.4.3(@babel/core@7.29.0)(@types/node@20.19.41)(react-dom@19.2.4(react@19.2.4))(react@19.2.4))(react-dom@19.2.4(react@19.2.4))(react@19.2.4)
       '@einblick/sdk':
-        specifier: 3.28.0
-        version: 3.28.0(next@16.4.3(@babel/core@7.29.0)(@types/node@20.19.41)(react-dom@19.2.4(react@19.2.4))(react@19.2.4))(react-dom@19.2.4(react@19.2.4))(react@19.2.4)
+        specifier: 3.33.0
+        version: 3.33.0(next@16.4.3(@babel/core@7.29.0)(@types/node@20.19.41)(react-dom@19.2.4(react@19.2.4))(react@19.2.4))(react-dom@19.2.4(react@19.2.4))(react@19.2.4)
       lucide-react:
         specifier: ^1.16.0
         version: 1.16.0(react@19.2.4)
@@ -146,8 +146,8 @@ packages:
       react-dom:
         optional: true
 
-  '@einblick/editor@0.4.0':
-    resolution: {integrity: sha512-YLGGb0pwn19c8Oz2+CnUqNNDhZ6W2ER8XEJKS9iG74K5UwtZbzdQv+DJnYQTGYtlsngD/c4x1GvXA77anyfGsg==}
+  '@einblick/editor@0.4.1':
+    resolution: {integrity: sha512-dyZCyRvMq4XrwCUG6ahtzNamNRyW9CXUnLzRK7l+hnw5zJAEcMLEsFymuTLa18RdXPnfb6cXDZgq8UjmKVIOHg==}
     engines: {node: '>=24.0.0'}
     peerDependencies:
       next: ^15.5.18 || >=16.2.6
@@ -161,8 +161,8 @@ packages:
       react-dom:
         optional: true
 
-  '@einblick/sdk@3.28.0':
-    resolution: {integrity: sha512-62JSGX5TMmBJJjGBJH1v3FgS/aMU4PBCkvx16ikWFG1t7EBB8gUBPWsg8CirwqqVTiRgrrykbb9p1o5g3Ra1ag==}
+  '@einblick/sdk@3.33.0':
+    resolution: {integrity: sha512-ha23A+gUTtJ2LYCT3kikenqKiHtnlmeUJGrlnscwjPb9lPpB+bWicaldWStMo5MFiI27oSnjgAQf8VnYNekE2A==}
     engines: {node: '>=24.0.0'}
     hasBin: true
     peerDependencies:
@@ -2423,7 +2423,7 @@ snapshots:
       react: 19.2.4
       react-dom: 19.2.4(react@19.2.4)
 
-  '@einblick/editor@0.4.0(next@16.4.3(@babel/core@7.29.0)(@types/node@20.19.41)(react-dom@19.2.4(react@19.2.4))(react@19.2.4))(react-dom@19.2.4(react@19.2.4))(react@19.2.4)':
+  '@einblick/editor@0.4.1(next@16.4.3(@babel/core@7.29.0)(@types/node@20.19.41)(react-dom@19.2.4(react@19.2.4))(react@19.2.4))(react-dom@19.2.4(react@19.2.4))(react@19.2.4)':
     dependencies:
       '@tiptap/core': 3.31.3(@tiptap/pm@3.31.3)
       '@tiptap/pm': 3.31.3
@@ -2433,7 +2433,7 @@ snapshots:
       react: 19.2.4
       react-dom: 19.2.4(react@19.2.4)
 
-  '@einblick/sdk@3.28.0(next@16.4.3(@babel/core@7.29.0)(@types/node@20.19.41)(react-dom@19.2.4(react@19.2.4))(react@19.2.4))(react-dom@19.2.4(react@19.2.4))(react@19.2.4)':
+  '@einblick/sdk@3.33.0(next@16.4.3(@babel/core@7.29.0)(@types/node@20.19.41)(react-dom@19.2.4(react@19.2.4))(react@19.2.4))(react-dom@19.2.4(react@19.2.4))(react@19.2.4)':
     optionalDependencies:
       next: 16.4.3(@babel/core@7.29.0)(@types/node@20.19.41)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)
       react: 19.2.4
