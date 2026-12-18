@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       '@einblick/analytics':
-        specifier: 0.1.7
-        version: 0.1.7(next@16.4.6(@babel/core@7.29.0)(@types/node@20.19.41)(react-dom@19.2.4(react@19.2.4))(react@19.2.4))(react-dom@19.2.4(react@19.2.4))(react@19.2.4)
+        specifier: 0.1.8
+        version: 0.1.8(next@16.4.6(@babel/core@7.29.0)(@types/node@20.19.41)(react-dom@19.2.4(react@19.2.4))(react@19.2.4))(react-dom@19.2.4(react@19.2.4))(react@19.2.4)
       '@einblick/editor':
         specifier: 0.4.3
         version: 0.4.3(next@16.4.6(@babel/core@7.29.0)(@types/node@20.19.41)(react-dom@19.2.4(react@19.2.4))(react@19.2.4))(react-dom@19.2.4(react@19.2.4))(react@19.2.4)
@@ -131,8 +131,8 @@ packages:
     resolution: {integrity: sha512-LwdZHpScM4Qz8Xw2iKSzS+cfglZzJGvofQICy7W7v4caru4EaAmyUuO6BGrbyQ2mYV11W0U8j5mBhd14dd3B0A==}
     engines: {node: '>=6.9.0'}
 
-  '@einblick/analytics@0.1.7':
-    resolution: {integrity: sha512-st91+Tn4bZVmHWu/IUs4j+bkdrdFY5RJ0xXx7EFtlJUru/8pFV3shicIvxIxlfvVXbAsE5wtTSYgUlMxnkeZZg==}
+  '@einblick/analytics@0.1.8':
+    resolution: {integrity: sha512-YiO5PW1j20/V0k75rNkGjXNnoV2W+yCXBv+bf78cET96ac8DQm/Eoc9LxQ+nSlHzz4nYNZqw+3CY3T5MmxJQ1w==}
     engines: {node: '>=20'}
     peerDependencies:
       next: '>=15.0.0'
@@ -2412,7 +2412,7 @@ snapshots:
       '@babel/helper-string-parser': 7.27.1
       '@babel/helper-validator-identifier': 7.28.5
 
-  '@einblick/analytics@0.1.7(next@16.4.6(@babel/core@7.29.0)(@types/node@20.19.41)(react-dom@19.2.4(react@19.2.4))(react@19.2.4))(react-dom@19.2.4(react@19.2.4))(react@19.2.4)':
+  '@einblick/analytics@0.1.8(next@16.4.6(@babel/core@7.29.0)(@types/node@20.19.41)(react-dom@19.2.4(react@19.2.4))(react@19.2.4))(react-dom@19.2.4(react@19.2.4))(react@19.2.4)':
     optionalDependencies:
       next: 16.4.6(@babel/core@7.29.0)(@types/node@20.19.41)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)
       react: 19.2.4
