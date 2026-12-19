@@ -12,8 +12,8 @@ importers:
         specifier: 0.1.8
         version: 0.1.8(next@16.4.6(@babel/core@7.29.0)(@types/node@20.19.41)(react-dom@19.2.4(react@19.2.4))(react@19.2.4))(react-dom@19.2.4(react@19.2.4))(react@19.2.4)
       '@einblick/editor':
-        specifier: 0.4.3
-        version: 0.4.3(next@16.4.6(@babel/core@7.29.0)(@types/node@20.19.41)(react-dom@19.2.4(react@19.2.4))(react@19.2.4))(react-dom@19.2.4(react@19.2.4))(react@19.2.4)
+        specifier: 0.5.0
+        version: 0.5.0(next@16.4.6(@babel/core@7.29.0)(@types/node@20.19.41)(react-dom@19.2.4(react@19.2.4))(react@19.2.4))(react-dom@19.2.4(react@19.2.4))(react@19.2.4)
       '@einblick/sdk':
         specifier: 3.50.0
         version: 3.50.0(next@16.4.6(@babel/core@7.29.0)(@types/node@20.19.41)(react-dom@19.2.4(react@19.2.4))(react@19.2.4))(react-dom@19.2.4(react@19.2.4))(react@19.2.4)
@@ -146,8 +146,8 @@ packages:
       react-dom:
         optional: true
 
-  '@einblick/editor@0.4.3':
-    resolution: {integrity: sha512-Y7tJqe/sxXWP5Cp4LW6c05kmVeftwCxdv9AfrscAJERmYlmP/JMFKvMsoIB5yUvUAj63RdQmnnnrBwokBcQo6g==}
+  '@einblick/editor@0.5.0':
+    resolution: {integrity: sha512-zX8QB9iFScAS2Q2ZWt1tx0wcE+CIsxum6/M0/ztgkVqDLXjI+JIxa656o7ptQJAXaess4rnDNcpnmhWrCP2P3w==}
     engines: {node: '>=24.0.0'}
     peerDependencies:
       next: ^15.5.18 || >=16.2.6
@@ -2418,7 +2418,7 @@ snapshots:
       react: 19.2.4
       react-dom: 19.2.4(react@19.2.4)
 
-  '@einblick/editor@0.4.3(next@16.4.6(@babel/core@7.29.0)(@types/node@20.19.41)(react-dom@19.2.4(react@19.2.4))(react@19.2.4))(react-dom@19.2.4(react@19.2.4))(react@19.2.4)':
+  '@einblick/editor@0.5.0(next@16.4.6(@babel/core@7.29.0)(@types/node@20.19.41)(react-dom@19.2.4(react@19.2.4))(react@19.2.4))(react-dom@19.2.4(react@19.2.4))(react@19.2.4)':
     dependencies:
       '@tiptap/core': 3.31.3(@tiptap/pm@3.31.3)
       '@tiptap/pm': 3.31.3

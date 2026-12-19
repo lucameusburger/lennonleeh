@@ -15,7 +15,7 @@
   },
   "dependencies": {
     "@einblick/analytics": "0.1.8",
-    "@einblick/editor": "0.4.3",
+    "@einblick/editor": "0.5.0",
     "@einblick/sdk": "3.50.0",
     "lucide-react": "^1.16.0",
     "next": "16.4.6",
